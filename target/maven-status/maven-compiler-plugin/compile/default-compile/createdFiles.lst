@@ -1,0 +1,6 @@
+com\bfh\api\GenerateWebhookRequest.class
+com\bfh\api\GenerateWebhookResponse.class
+com\bfh\BootRunner.class
+com\bfh\Application.class
+com\bfh\api\FinalQueryRequest.class
+com\bfh\service\FlowService.class
